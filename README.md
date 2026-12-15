@@ -15,7 +15,7 @@
 
 <p align="center"><img src="assets/divider.png" alt=""></p>
 
-## <img src="assets/icon-cat.png" height="26" alt=""> Sobre mim
+## <img src="assets/icon-cat.png" align="center" height="26" alt=""> Sobre mim
 
 Meu nome é **Cibely Ribeiro**, mas pode me chamar de Bel. Trabalho com contabilidade e me formo em **Ciências Contábeis pela PUC Minas** em dezembro de 2026.
 
@@ -23,7 +23,7 @@ Já cuidei de contas a pagar e a receber, faturamento, orçamento e compras. Gos
 
 Já fui professora de inglês, gosto de capivaras e de Harry Potter. A caneca, a calculadora e o jarro da capivara lá de cima existem de verdade.
 
-## <img src="assets/icon-book.png" height="26" alt=""> Minha estante
+## <img src="assets/icon-book.png" align="center" height="26" alt=""> Minha estante
 
 <p align="center">
   <img src="assets/bookshelf.gif" width="100%" alt="Estante em pixel art com três pilhas de livros. Projetos: Python, Django, SQL e PostgreSQL. Trabalho: Excel e Power BI. Faculdade: Java, Spring, C#, JavaScript, HTML e CSS.">
@@ -35,7 +35,7 @@ Já fui professora de inglês, gosto de capivaras e de Harry Potter. A caneca, a
 | **Trabalho** | Excel e Power BI, que já usei na rotina financeira |
 | **Faculdade** | Java, Spring, C#, JavaScript, HTML e CSS, que vi em aula |
 
-## <img src="assets/icon-capybara.png" height="28" alt=""> Projetos
+## <img src="assets/icon-capybara.png" align="center" height="28" alt=""> Projetos
 
 <table>
   <tr>
@@ -58,7 +58,7 @@ Já fui professora de inglês, gosto de capivaras e de Harry Potter. A caneca, a
 <p align="center"><img src="assets/divider.png" alt=""></p>
 
 <details>
-<summary><img src="assets/icon-mug.png" height="20" alt=""> <b>In English</b></summary>
+<summary><img src="assets/icon-mug.png" align="center" height="20" alt=""> <b>In English</b></summary>
 
 <br>
 
