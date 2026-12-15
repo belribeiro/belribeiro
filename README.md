@@ -5,8 +5,8 @@
 <h1 align="center">oi, eu sou a Bel</h1>
 
 <p align="center">
-  <b>da contabilidade para a tecnologia</b><br>
-  Itabira, Minas Gerais
+  <b>Formanda em Ciências Contábeis na PUC Minas</b><br>
+  Próxima parada, Sistemas de Informação na FIAP
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ## <img src="assets/icon-cat.png" align="center" height="26" alt=""> Sobre mim
 
-Meu nome é **Cibely Ribeiro**, mas pode me chamar de Bel. Trabalho com contabilidade e me formo em **Ciências Contábeis pela PUC Minas** em dezembro de 2026.
+Meu nome é **Cibely Ribeiro**, mas pode me chamar de Bel. Trabalho com contabilidade e me formo em **Ciências Contábeis pela PUC Minas** em dezembro de 2026. Depois, sigo para **Sistemas de Informação na FIAP**.
 
 Já cuidei de contas a pagar e a receber, faturamento, orçamento e compras. Gosto de transformar essa rotina em números que ajudam a decidir, e agora estou aprendendo a fazer isso também com **Python e SQL**.
 
@@ -62,7 +62,7 @@ Já fui professora de inglês, gosto de capivaras e de Harry Potter. A caneca, a
 
 <br>
 
-Hi, I'm **Cibely Ribeiro**, but you can call me Bel. I work in accounting in Itabira, Brazil, and I graduate in Accounting from PUC Minas in December 2026.
+Hi, I'm **Cibely Ribeiro**, but you can call me Bel. I work in accounting in Itabira, Brazil, and I graduate in Accounting from PUC Minas in December 2026. Next up is Information Systems at FIAP.
 
 I have handled accounts payable and receivable, invoicing, budgeting and purchasing. I like turning that routine into numbers that help people decide, and I'm now learning to do it with **Python and SQL** too. I also used to teach English.
 
