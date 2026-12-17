@@ -21,7 +21,7 @@ Meu nome é **Cibely Ribeiro**, mas pode me chamar de Bel. Trabalho com contabil
 
 Já cuidei de contas a pagar e a receber, faturamento, orçamento e compras. Gosto de transformar essa rotina em números que ajudam a decidir, e agora estou aprendendo a fazer isso também com **Python e SQL**.
 
-Já fui professora de inglês, gosto de capivaras e de Harry Potter. A caneca, a calculadora e o jarro da capivara lá de cima existem de verdade.
+Já fui professora de inglês, gosto de capivaras e de Harry Potter. O desenho lá de cima tem a minha caneca, a minha calculadora e o meu jarro de capivara.
 
 ## <img src="assets/icon-book.png" align="center" height="26" alt=""> Minha estante
 
